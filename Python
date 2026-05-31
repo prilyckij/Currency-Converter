@@ -1,0 +1,8 @@
+def convert(amount, rate):
+    return amount * rate
+
+usd = 100
+eur_rate = 0.92
+
+print(f"USD: {usd}")
+print(f"EUR: {convert(usd, eur_rate):.2f}")
