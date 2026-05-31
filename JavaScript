@@ -1,0 +1,9 @@
+function convert(amount, rate) {
+    return amount * rate;
+}
+
+const usd = 100;
+const eurRate = 0.92;
+
+console.log(`USD: ${usd}`);
+console.log(`EUR: ${convert(usd, eurRate).toFixed(2)}`);
