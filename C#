@@ -1,0 +1,18 @@
+using System;
+
+class Program
+{
+    static double Convert(double amount, double rate)
+    {
+        return amount * rate;
+    }
+
+    static void Main()
+    {
+        double usd = 100;
+        double eurRate = 0.92;
+
+        Console.WriteLine($"USD: {usd}");
+        Console.WriteLine($"EUR: {Convert(usd, eurRate):F2}");
+    }
+}
